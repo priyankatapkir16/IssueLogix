@@ -33,5 +33,4 @@ These are demo-only credentials for local testing:
 - Employee: `employee1` / `emp123`
 - User: `user1` / `user123`
 
-## Screenshots
-Add screenshots here when available.
+
